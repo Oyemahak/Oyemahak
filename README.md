@@ -1,12 +1,75 @@
-# Mahak Patel
-
-**UX Engineer & Web Developer · AI-assisted product development · Toronto, Canada**
+<h1 align="center">
+  <img src="./assets/profile-banner.svg" width="960" alt="Mahak Patel · UX Engineer &amp; Web Developer · Toronto, Canada">
+</h1>
 
 I design and build web products for schools and businesses, from enrollment and reporting tools to client portals and AI workflows that keep people in control of releases. I’m a **Web Developer & Programmer at CanSTEM Education Private School** and the **founder of MSPixelPulse Web Solutions**.
 
-[Portfolio](https://mahakpatel.com/) · [LinkedIn](https://www.linkedin.com/in/mahak-patel-167640150/) · [MSPixelPulse](https://mspixelpulse.com/) · [Writing](https://mahakpatel.com/blog)
+<p align="center"><strong><a href="https://mahakpatel.com/">Portfolio</a> · <a href="https://www.linkedin.com/in/mahak-patel-167640150/">LinkedIn</a> · <a href="https://mspixelpulse.com/">MSPixelPulse</a> · <a href="https://mahakpatel.com/blog">Writing</a></strong></p>
+
+## AI toolkit
+
+**Advanced**
+
+<img src="./assets/badges/codex.svg" width="148" height="38" alt="OpenAI Codex"> <img src="./assets/badges/claude-code.svg" width="137" height="38" alt="Claude Code"> <img src="./assets/badges/chatgpt.svg" width="110" height="38" alt="ChatGPT">
+
+**Applied**
+
+<img src="./assets/badges/agents-sdk.svg" width="186" height="38" alt="OpenAI Agents SDK"> <img src="./assets/badges/mcp.svg" width="80" height="38" alt="MCP"> <img src="./assets/badges/gemini-cli.svg" width="124" height="38" alt="Gemini CLI"> <img src="./assets/badges/copilot.svg" width="151" height="38" alt="GitHub Copilot">
+
+**Familiar**
+
+<img src="./assets/badges/gemini-assist.svg" width="184" height="38" alt="Gemini Code Assist"> <img src="./assets/badges/cursor.svg" width="95" height="38" alt="Cursor"> <img src="./assets/badges/deepseek.svg" width="117" height="38" alt="DeepSeek">
+
+I use AI to plan, investigate, build, and review changes. Releases go through tests, browser checks, and human approval.
+
+<details>
+<summary>How I use each tool</summary>
+
+| Tool | Project use |
+| --- | --- |
+| OpenAI Codex · Advanced | Repository investigation, implementation, debugging, and acceptance checks. |
+| Claude Code · Advanced | Repository rules, isolated worktrees, specialist workflows, and code review. |
+| ChatGPT · Advanced | Product requirements, UX decisions, technical plans, and QA criteria. |
+| OpenAI Agents SDK · Applied | Agent orchestration and tool permissions in Aurelion. |
+| Model Context Protocol · Applied | Scoped tools and approval checks in Aurelion. |
+| Gemini CLI · Applied | Cross-tool engineering workflows in Aurelion. |
+| GitHub Copilot · Applied | Browser prototypes and coding assistance. |
+| Gemini Code Assist, Cursor, DeepSeek · Familiar | Developer workflows and tradeoffs covered in my technical writing. |
+
+[My AI coding workflow](https://mahakpatel.com/blog/ai-coding-agents-web-developer-workflow-2026) · [AI tool comparison](https://mahakpatel.com/blog/ai-tools-changing-web-development-2026)
+
+</details>
+
+## Technology stack
+
+**Frontend**
+
+<img src="./assets/badges/react.svg" width="88" height="38" alt="React"> <img src="./assets/badges/typescript.svg" width="123" height="38" alt="TypeScript"> <img src="./assets/badges/javascript.svg" width="121" height="38" alt="JavaScript"> <img src="./assets/badges/vite.svg" width="75" height="38" alt="Vite"> <img src="./assets/badges/html.svg" width="97" height="38" alt="HTML5"> <img src="./assets/badges/css.svg" width="77" height="38" alt="CSS"> <img src="./assets/badges/tailwind.svg" width="139" height="38" alt="Tailwind CSS"> <img src="./assets/badges/vue.svg" width="91" height="38" alt="Vue.js"> <img src="./assets/badges/nextjs.svg" width="96" height="38" alt="Next.js">
+
+**Backend and data**
+
+<img src="./assets/badges/node.svg" width="101" height="38" alt="Node.js"> <img src="./assets/badges/express.svg" width="104" height="38" alt="Express"> <img src="./assets/badges/postgres.svg" width="131" height="38" alt="PostgreSQL"> <img src="./assets/badges/mysql.svg" width="98" height="38" alt="MySQL"> <img src="./assets/badges/mongodb.svg" width="117" height="38" alt="MongoDB"> <img src="./assets/badges/neon.svg" width="85" height="38" alt="Neon"> <img src="./assets/badges/dotnet.svg" width="81" height="38" alt=".NET"> <img src="./assets/badges/php.svg" width="77" height="38" alt="PHP">
+
+**Other languages**
+
+<img src="./assets/badges/cpp.svg" width="75" height="38" alt="C++"> <img src="./assets/badges/java.svg" width="81" height="38" alt="Java">
+
+**Design and learning**
+
+<img src="./assets/badges/figma.svg" width="91" height="38" alt="Figma"> <img src="./assets/badges/wordpress.svg" width="123" height="38" alt="WordPress"> <img src="./assets/badges/moodle.svg" width="100" height="38" alt="Moodle">
+
+**Delivery**
+
+<img src="./assets/badges/git.svg" width="69" height="38" alt="Git"> <img src="./assets/badges/github.svg" width="97" height="38" alt="GitHub"> <img src="./assets/badges/actions.svg" width="154" height="38" alt="GitHub Actions"> <img src="./assets/badges/vercel.svg" width="91" height="38" alt="Vercel"> <img src="./assets/badges/playwright.svg" width="121" height="38" alt="Playwright">
+
+**Engineering practices** · REST APIs, role-based access, UX research, prototyping, design systems, accessibility, technical SEO, and browser QA.
 
 ## Selected projects
+
+<p align="center">
+  <a href="https://mahakpatel.com/work/mspixelpulse"><img src="./assets/aurelion.webp" width="48%" alt="Aurelion approval queue and specialist agent directory"></a>
+  <a href="https://mahakpatel.com/work/canstem-enrollment-portal"><img src="./assets/enrollment.webp" width="48%" alt="CanSTEM portal workspaces for payments and follow-ups"></a>
+</p>
 
 - **Aurelion AI Agent Team** — I built a private engineering console for MSPixelPulse with 20 specialist agents, reusable skills, task routing, and human approval for external actions. [Case study](https://mahakpatel.com/work/mspixelpulse)
 - **CanSTEM Enrollment Portal** — School operations software for enrollment, report cards and transcripts, searchable academic records, and accessible admin workflows. [Case study](https://mahakpatel.com/work/canstem-enrollment-portal)
@@ -16,32 +79,6 @@ I design and build web products for schools and businesses, from enrollment and 
 - **MSPixelPulse industry demos** — Responsive business site concepts with distinct customer journeys, including restaurant menus and reservations and a dental appointment demo. [Restaurant demo](https://restaurant.mspixelpulse.com/) · [Dental demo](https://dental.mspixelpulse.com/)
 - **QRonster** — A small JavaScript QR generator with a playful take on waiting for your code. [Source](https://github.com/Oyemahak/QRonster)
 
-## AI toolkit
-
-Levels reflect how I’ve applied each tool. **Advanced** means I use it in structured project workflows. **Applied** means I’ve used it for a specific project or integration. **Familiar** means I can explain where it fits and what to evaluate.
-
-| Tool or platform | Level | How I use it |
-| --- | --- | --- |
-| **OpenAI Codex** | Advanced | Investigate repositories, implement and debug full-stack changes, and verify work against acceptance criteria. |
-| **Claude Code** | Advanced | Run repository-aware implementation and review workflows with project rules, isolated worktrees, and specialist agents. |
-| **ChatGPT** | Advanced | Turn operational problems into product requirements, compare UX decisions, and write technical plans and QA criteria. |
-| **OpenAI Agents SDK** | Applied | Design and implement agent orchestration and tool permissions in Aurelion. |
-| **Model Context Protocol (MCP)** | Applied | Expose scoped tools through Aurelion and pair tool access with explicit permissions and approval checks. |
-| **Gemini CLI** | Applied | Work with Gemini CLI as part of Aurelion’s cross-tool engineering workflow. |
-| **GitHub Copilot** | Applied | Prototype browser interactions and use coding assistance across project workflows. |
-| **Gemini Code Assist, Cursor, DeepSeek** | Familiar | Compare their developer workflows and tradeoffs in my technical writing. |
-
-I define the requirements and constraints, use agents for scoped implementation and review, then validate the result with tests, browser checks, and human approval for releases.
-
-[My AI coding workflow](https://mahakpatel.com/blog/ai-coding-agents-web-developer-workflow-2026) · [AI tool comparison](https://mahakpatel.com/blog/ai-tools-changing-web-development-2026)
-
-## Engineering and design
-
-- **Frontend** · React, TypeScript, JavaScript, Vite, HTML, CSS, Tailwind CSS
-- **Backend and data** · Node.js, Express, PostgreSQL, SQL, REST APIs, role-based access
-- **Design and education** · Figma, UX research, prototyping, design systems, accessibility, WordPress, Moodle
-- **Delivery** · Git, GitHub Actions, Vercel, Playwright, technical SEO, browser QA
-
 ## Experience and education
 
 - **CanSTEM Education Private School** · Web Developer & Programmer, following a part-time User Experience Designer role.
@@ -49,3 +86,5 @@ I define the requirements and constraints, use agents for scoped implementation 
 - **Accenture** · Software Engineer and later User Experience Designer on Citi client programs.
 - **Humber Polytechnic** · Graduate certificates in Web Development (2025) and User Experience Design (2024).
 - **L. D. College of Engineering** · B.E. in Information Technology (2020).
+
+<!-- Brand marks from Lobe Icons, Simple Icons, and Devicon at pinned source revisions. Names and marks identify the respective tools. -->

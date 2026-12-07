@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="216" viewBox="0 0 960 216" role="img" aria-labelledby="title">
+  <title id="title">Mahak Patel, UX Engineer and Web Developer in Toronto, Canada</title>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#0d1528"/>
+      <stop offset="1" stop-color="#17264a"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#425fa8" stop-opacity=".65"/>
+      <stop offset="1" stop-color="#243863" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="moon" x2="1" y2="1">
+      <stop stop-color="#eef6ff"/>
+      <stop offset=".65" stop-color="#a2baff"/>
+      <stop offset="1" stop-color="#788ee3"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="960" height="216" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="216" fill="url(#background)"/>
+    <ellipse cx="800" cy="105" rx="255" ry="175" fill="url(#light)"/>
+    <g fill="none" stroke="#8daaff" opacity=".35">
+      <ellipse cx="792" cy="105" rx="154" ry="46" transform="rotate(-21 792 105)"/>
+      <ellipse cx="792" cy="105" rx="193" ry="68" transform="rotate(-21 792 105)"/>
+    </g>
+    <circle cx="795" cy="103" r="45" fill="url(#moon)"/>
+    <g fill="#8097e9" opacity=".42">
+      <circle cx="782" cy="86" r="9"/>
+      <circle cx="804" cy="113" r="13"/>
+      <circle cx="787" cy="130" r="5"/>
+    </g>
+    <g fill="#afc9ff">
+      <circle cx="655" cy="178" r="2.5"/>
+      <circle cx="890" cy="48" r="3"/>
+      <circle cx="914" cy="152" r="1.5"/>
+      <circle cx="672" cy="47" r="1.5"/>
+      <path d="M708 68l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/>
+      <path d="M856 151l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/>
+    </g>
+    <g font-family="Arial, sans-serif">
+      <text x="48" y="53" fill="#a9c5ff" font-size="21" font-weight="700">TORONTO, CANADA</text>
+      <text x="45" y="120" fill="#f5f8ff" font-size="70" font-weight="700" letter-spacing="-2">Mahak Patel</text>
+      <text x="48" y="166" fill="#d6e3ff" font-size="31">UX Engineer &amp; Web Developer</text>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="959" height="215" rx="22" fill="none" stroke="#52678f"/>
+</svg>
