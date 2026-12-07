@@ -1,12 +1,12 @@
-<h1 align="center">
-  <img src="./assets/profile-banner.svg" width="960" alt="Mahak Patel · UX Engineer &amp; Web Developer · Toronto, Canada">
-</h1>
+# Mahak Patel
 
-I design and build web products for schools and businesses, from enrollment and reporting tools to client portals and AI workflows that keep people in control of releases. I’m a **Web Developer & Programmer at CanSTEM Education Private School** and the **founder of MSPixelPulse Web Solutions**.
+**UX Engineer & Web Developer · Toronto, Canada**
 
-<p align="center"><strong><a href="https://mahakpatel.com/">Portfolio</a> · <a href="https://www.linkedin.com/in/mahak-patel-167640150/">LinkedIn</a> · <a href="https://mspixelpulse.com/">MSPixelPulse</a> · <a href="https://mahakpatel.com/blog">Writing</a></strong></p>
+I build web products and AI workflows for schools and businesses. I’m a **Web Developer & Programmer at CanSTEM Education Private School** and the **founder of MSPixelPulse Web Solutions**.
 
-## AI toolkit
+[Portfolio](https://mahakpatel.com/) · [LinkedIn](https://www.linkedin.com/in/mahak-patel-167640150/) · [MSPixelPulse](https://mspixelpulse.com/) · [Writing](https://mahakpatel.com/blog)
+
+## <img src="./assets/accents/ai-tools.svg" width="22" height="17" alt=""> AI toolkit
 
 **Advanced**
 
@@ -15,10 +15,11 @@ I design and build web products for schools and businesses, from enrollment and 
 **Applied**
 
 <img src="./assets/badges/agents-sdk.svg" width="186" height="38" alt="OpenAI Agents SDK"> <img src="./assets/badges/mcp.svg" width="80" height="38" alt="MCP"> <img src="./assets/badges/gemini-cli.svg" width="124" height="38" alt="Gemini CLI"> <img src="./assets/badges/copilot.svg" width="151" height="38" alt="GitHub Copilot">
+<img src="./assets/badges/responses-api.svg" width="208" height="38" alt="OpenAI Responses API"> <img src="./assets/badges/realtime-api.svg" width="190" height="38" alt="OpenAI Realtime API"> <img src="./assets/badges/anthropic-api.svg" width="144" height="38" alt="Anthropic API">
 
 **Familiar**
 
-<img src="./assets/badges/gemini-assist.svg" width="184" height="38" alt="Gemini Code Assist"> <img src="./assets/badges/cursor.svg" width="95" height="38" alt="Cursor"> <img src="./assets/badges/deepseek.svg" width="117" height="38" alt="DeepSeek">
+<img src="./assets/badges/gemini-assist.svg" width="184" height="38" alt="Gemini Code Assist"> <img src="./assets/badges/cursor.svg" width="95" height="38" alt="Cursor"> <img src="./assets/badges/deepseek.svg" width="117" height="38" alt="DeepSeek"> <img src="./assets/badges/claude.svg" width="97" height="38" alt="Claude"> <img src="./assets/badges/gemini.svg" width="151" height="38" alt="Google Gemini">
 
 I use AI to plan, investigate, build, and review changes. Releases go through tests, browser checks, and human approval.
 
@@ -34,13 +35,26 @@ I use AI to plan, investigate, build, and review changes. Releases go through te
 | Model Context Protocol · Applied | Scoped tools and approval checks in Aurelion. |
 | Gemini CLI · Applied | Cross-tool engineering workflows in Aurelion. |
 | GitHub Copilot · Applied | Browser prototypes and coding assistance. |
-| Gemini Code Assist, Cursor, DeepSeek · Familiar | Developer workflows and tradeoffs covered in my technical writing. |
+| OpenAI Responses API · Applied | Course document retrieval and grounded answers in the CanSTEM AI Tutor prototype. |
+| OpenAI Realtime API · Applied | Low-latency voice interaction in the AI Tutor prototype. |
+| Anthropic API · Applied | Lesson and quiz drafting in MSPixelPulse Academy Studio. |
+| Claude, Google Gemini, Gemini Code Assist, Cursor, DeepSeek · Familiar | Developer workflows and tradeoffs covered in my technical writing. |
 
-[My AI coding workflow](https://mahakpatel.com/blog/ai-coding-agents-web-developer-workflow-2026) · [AI tool comparison](https://mahakpatel.com/blog/ai-tools-changing-web-development-2026)
+[Prompt engineering for designers](https://mahakpatel.com/blog/prompt-engineering-for-designers) · [My AI coding workflow](https://mahakpatel.com/blog/ai-coding-agents-web-developer-workflow-2026) · [AI tool comparison](https://mahakpatel.com/blog/ai-tools-changing-web-development-2026)
 
 </details>
 
-## Technology stack
+**AI ecosystem reference** · Tools for prototyping, orchestration, automation, and research.
+
+<img src="./assets/badges/v0.svg" width="111" height="38" alt="Vercel v0"> <img src="./assets/badges/lovable.svg" width="104" height="38" alt="Lovable"> <img src="./assets/badges/replit.svg" width="134" height="38" alt="Replit Agent"> <img src="./assets/badges/figma-make.svg" width="131" height="38" alt="Figma Make"> <img src="./assets/badges/langgraph.svg" width="126" height="38" alt="LangGraph"> <img src="./assets/badges/n8n.svg" width="75" height="38" alt="n8n"> <img src="./assets/badges/notebooklm.svg" width="137" height="38" alt="NotebookLM"> <img src="./assets/badges/perplexity.svg" width="117" height="38" alt="Perplexity">
+
+## <img src="./assets/accents/ai-engineering.svg" width="22" height="17" alt=""> AI engineering
+
+- **Multi-agent orchestration and tool calling** · Aurelion routes work to specialist agents, loads relevant skills and context, and uses Model Context Protocol (MCP) to expose scoped tools.
+- **Retrieval-augmented generation (RAG) and realtime multimodal AI** · The CanSTEM AI Tutor prototype grounds answers in course files through vector-store retrieval and supports live voice via the OpenAI Realtime API.
+- **Human-in-the-loop automation and AI governance** · Aurelion uses least-privilege tool access, specific action approvals, audit logs, and model spending limits. Academy Studio puts generated course content through staff review.
+
+## <img src="./assets/accents/stack.svg" width="22" height="17" alt=""> Technology stack
 
 **Frontend**
 
@@ -64,9 +78,9 @@ I use AI to plan, investigate, build, and review changes. Releases go through te
 
 **Engineering practices** · REST APIs, role-based access, UX research, prototyping, design systems, accessibility, technical SEO, and browser QA.
 
-## Selected projects
+## <img src="./assets/accents/projects.svg" width="22" height="17" alt=""> Selected projects
 
-<p align="center">
+<p>
   <a href="https://mahakpatel.com/work/mspixelpulse"><img src="./assets/aurelion.webp" width="48%" alt="Aurelion approval queue and specialist agent directory"></a>
   <a href="https://mahakpatel.com/work/canstem-enrollment-portal"><img src="./assets/enrollment.webp" width="48%" alt="CanSTEM portal workspaces for payments and follow-ups"></a>
 </p>
@@ -75,11 +89,12 @@ I use AI to plan, investigate, build, and review changes. Releases go through te
 - **CanSTEM Enrollment Portal** — School operations software for enrollment, report cards and transcripts, searchable academic records, and accessible admin workflows. [Case study](https://mahakpatel.com/work/canstem-enrollment-portal)
 - **MSPixelPulse Web Solutions** — A React and Node.js agency platform with a quote builder and separate client, admin, and developer workspaces for projects, files, messaging, and billing. [Live site](https://mspixelpulse.com/) · [Frontend](https://github.com/Oyemahak/MSPixelPulse-Frontend) · [API](https://github.com/Oyemahak/MSPixelPulse-Backend)
 - **MSPixelPulse Academy** — A learning portal with course materials, quizzes, a learner experience, and a staff studio for preparing and reviewing lesson content. [Frontend source](https://github.com/Oyemahak/MSPixelPulse-Frontend/tree/main/src/portals/academy)
+- **CanSTEM AI Tutor** — A voice-first learning prototype that retrieves information from course materials before answering. [Web app source](https://github.com/Oyemahak/canstem-ai-tutor-web) · [API source](https://github.com/Oyemahak/canstem-ai-tutor-api)
 - **Nexus Education** — A school website and a separate Moodle LMS project for online learning. [School website](https://nexuseps.com/) · [LMS repository](https://github.com/MSPixelPulseAgency/nexus-moodle-lms)
 - **MSPixelPulse industry demos** — Responsive business site concepts with distinct customer journeys, including restaurant menus and reservations and a dental appointment demo. [Restaurant demo](https://restaurant.mspixelpulse.com/) · [Dental demo](https://dental.mspixelpulse.com/)
 - **QRonster** — A small JavaScript QR generator with a playful take on waiting for your code. [Source](https://github.com/Oyemahak/QRonster)
 
-## Experience and education
+## <img src="./assets/accents/experience.svg" width="22" height="17" alt=""> Experience and education
 
 - **CanSTEM Education Private School** · Web Developer & Programmer, following a part-time User Experience Designer role.
 - **MSPixelPulse Web Solutions** · Founder, Web Developer & UX Designer.

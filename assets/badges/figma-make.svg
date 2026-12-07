@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="131" height="38" viewBox="0 0 131 38" role="img" aria-label="Figma Make">
+  <rect x=".5" y=".5" width="130" height="37" rx="10" fill="#243020" stroke="#607d54"/>
+  <svg x="10" y="8" width="22" height="22" viewBox="0 0 24 24" fill="#f4f7ff" color="#f4f7ff"><path d="M4 20a4 4 0 014-4h4v4a4 4 0 01-8 0z" fill="#24CB71"></path><path d="M12 0v8h4a4 4 0 000-8h-4z" fill="#FF7237"></path><path d="M15.967 16a4 4 0 100-8 4 4 0 000 8z" fill="#00B6FF"></path><path d="M4 4a4 4 0 004 4h4V0H8a4 4 0 00-4 4z" fill="#FF3737"></path><path d="M4 12a4 4 0 004 4h4V8H8a4 4 0 00-4 4z" fill="#874FFF"></path></svg>
+  <text x="38" y="24" fill="#f4f7ff" font-family="Arial, sans-serif" font-size="14" font-weight="700">Figma Make</text>
+</svg>
