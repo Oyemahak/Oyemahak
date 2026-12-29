@@ -1,10 +1,10 @@
 # Mahak Patel
 
-**UX Engineer & Web Developer · Toronto, Canada**
+**UX Engineer & Full-Stack Developer · Toronto, Canada**
 
-I build web products and AI workflows for schools and businesses. I’m a **Web Developer & Programmer at CanSTEM Education Private School** and the **founder of MSPixelPulse Web Solutions**.
+I build web products and AI workflows for schools and businesses. I’m the **Tech Lead at CanSTEM Education Private School** (official title: Web Developer – Programmer) and the **founder of MSPixelPulse Web Solutions**.
 
-[Portfolio](https://mahakpatel.com/) · [LinkedIn](https://www.linkedin.com/in/mahak-patel-167640150/) · [MSPixelPulse](https://mspixelpulse.com/) · [Writing](https://mahakpatel.com/blog)
+[Portfolio](https://mahakpatel.com/) · [LinkedIn](https://www.linkedin.com/in/mahak-patel-167640150/) · [MSPixelPulse](https://mspixelpulse.com/) · [Resume](https://mahakpatel.com/Mahak_Patel_Portfolio_Resume.pdf) · [Education technology](https://mahakpatel.com/education-technology) · [Writing](https://mahakpatel.com/blog)
 
 ## <img src="./assets/accents/ai-tools.svg" width="22" height="17" alt=""> AI toolkit
 
@@ -40,7 +40,7 @@ I use AI to plan, investigate, build, and review changes. Releases go through te
 | Anthropic API · Applied | Lesson and quiz drafting in MSPixelPulse Academy Studio. |
 | Claude, Google Gemini, Gemini Code Assist, Cursor, DeepSeek · Familiar | Developer workflows and tradeoffs covered in my technical writing. |
 
-[Prompt engineering for designers](https://mahakpatel.com/blog/prompt-engineering-for-designers) · [My AI coding workflow](https://mahakpatel.com/blog/ai-coding-agents-web-developer-workflow-2026) · [AI tool comparison](https://mahakpatel.com/blog/ai-tools-changing-web-development-2026)
+[How I build with AI](https://mahakpatel.com/how-i-build-with-ai) · [How I review AI-written code](https://mahakpatel.com/blog/review-ai-generated-code) · [AI tool comparison](https://mahakpatel.com/blog/ai-tools-changing-web-development-2026)
 
 </details>
 
@@ -63,10 +63,6 @@ I use AI to plan, investigate, build, and review changes. Releases go through te
 **Backend and data**
 
 <img src="./assets/badges/node.svg" width="101" height="38" alt="Node.js"> <img src="./assets/badges/express.svg" width="104" height="38" alt="Express"> <img src="./assets/badges/postgres.svg" width="131" height="38" alt="PostgreSQL"> <img src="./assets/badges/mysql.svg" width="98" height="38" alt="MySQL"> <img src="./assets/badges/mongodb.svg" width="117" height="38" alt="MongoDB"> <img src="./assets/badges/neon.svg" width="85" height="38" alt="Neon"> <img src="./assets/badges/dotnet.svg" width="81" height="38" alt=".NET"> <img src="./assets/badges/php.svg" width="77" height="38" alt="PHP">
-
-**Other languages**
-
-<img src="./assets/badges/cpp.svg" width="75" height="38" alt="C++"> <img src="./assets/badges/java.svg" width="81" height="38" alt="Java">
 
 **Design and learning**
 
@@ -96,7 +92,7 @@ I use AI to plan, investigate, build, and review changes. Releases go through te
 
 ## <img src="./assets/accents/experience.svg" width="22" height="17" alt=""> Experience and education
 
-- **CanSTEM Education Private School** · Web Developer & Programmer, following a part-time User Experience Designer role.
+- **CanSTEM Education Private School** · Tech Lead (official title: Web Developer – Programmer), following a part-time User Experience Designer role.
 - **MSPixelPulse Web Solutions** · Founder, Web Developer & UX Designer.
 - **Accenture** · Software Engineer and later User Experience Designer on Citi client programs.
 - **Humber Polytechnic** · Graduate certificates in Web Development (2025) and User Experience Design (2024).
