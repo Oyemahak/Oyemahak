@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="103" height="38" viewBox="0 0 103 38" role="img" aria-label="Angular">
+  <rect x=".5" y=".5" width="102" height="37" rx="10" fill="#121c30" stroke="#445778"/>
+  <svg x="10" y="8" width="22" height="22" viewBox="0 0 24 24" fill="#ff5c7a" color="#ff5c7a"><path d="M16.712 17.711H7.288l-1.204 2.916L12 24l5.916-3.373-1.204-2.916ZM14.692 0l7.832 16.855.814-12.856L14.692 0ZM9.308 0 .662 3.999l.814 12.856L9.308 0Zm-.405 13.93h6.198L12 6.396 8.903 13.93Z"/></svg>
+  <text x="38" y="24" fill="#f4f7ff" font-family="Arial, sans-serif" font-size="14" font-weight="700">Angular</text>
+</svg>

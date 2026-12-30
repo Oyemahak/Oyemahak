@@ -58,7 +58,7 @@ I use AI to plan, investigate, build, and review changes. Releases go through te
 
 **Frontend**
 
-<img src="./assets/badges/react.svg" width="88" height="38" alt="React"> <img src="./assets/badges/typescript.svg" width="123" height="38" alt="TypeScript"> <img src="./assets/badges/javascript.svg" width="121" height="38" alt="JavaScript"> <img src="./assets/badges/vite.svg" width="75" height="38" alt="Vite"> <img src="./assets/badges/html.svg" width="97" height="38" alt="HTML5"> <img src="./assets/badges/css.svg" width="77" height="38" alt="CSS"> <img src="./assets/badges/tailwind.svg" width="139" height="38" alt="Tailwind CSS"> <img src="./assets/badges/vue.svg" width="91" height="38" alt="Vue.js"> <img src="./assets/badges/nextjs.svg" width="96" height="38" alt="Next.js">
+<img src="./assets/badges/react.svg" width="88" height="38" alt="React"> <img src="./assets/badges/typescript.svg" width="123" height="38" alt="TypeScript"> <img src="./assets/badges/javascript.svg" width="121" height="38" alt="JavaScript"> <img src="./assets/badges/vite.svg" width="75" height="38" alt="Vite"> <img src="./assets/badges/html.svg" width="97" height="38" alt="HTML5"> <img src="./assets/badges/css.svg" width="77" height="38" alt="CSS"> <img src="./assets/badges/tailwind.svg" width="139" height="38" alt="Tailwind CSS"> <img src="./assets/badges/angular.svg" width="103" height="38" alt="Angular"> <img src="./assets/badges/nextjs.svg" width="96" height="38" alt="Next.js">
 
 **Backend and data**
 
@@ -81,8 +81,9 @@ I use AI to plan, investigate, build, and review changes. Releases go through te
   <a href="https://mahakpatel.com/work/canstem-enrollment-portal"><img src="./assets/enrollment.webp" width="48%" alt="CanSTEM portal workspaces for payments and follow-ups"></a>
 </p>
 
-- **Aurelion AI Agent Team** — I built a private engineering console for MSPixelPulse with 20 specialist agents, reusable skills, task routing, and human approval for external actions. [Case study](https://mahakpatel.com/work/mspixelpulse)
-- **CanSTEM Enrollment Portal** — School operations software for enrollment, report cards and transcripts, searchable academic records, and accessible admin workflows. [Case study](https://mahakpatel.com/work/canstem-enrollment-portal)
+- **CanSTEM LMS Learning Experience** — I led the redesign of a live Moodle LMS: a guided course path, one marking workspace, and 25+ custom plugins with 1,800+ automated tests, built with AI-assisted development. [Case study](https://mahakpatel.com/work/lms-learning-experience)
+- **Aurelion AI Agent Team** — I built a private engineering console for MSPixelPulse with 20 agents (one coordinator and 19 specialists), reusable skills, task routing, and human approval for external actions. [Case study](https://mahakpatel.com/work/mspixelpulse)
+- **CanSTEM Enrollment Portal** — I am the lead developer of this school operations platform for enrollment, report cards and transcripts, searchable academic records, and staff workflows. [Case study](https://mahakpatel.com/work/canstem-enrollment-portal)
 - **MSPixelPulse Web Solutions** — A React and Node.js agency platform with a quote builder and separate client, admin, and developer workspaces for projects, files, messaging, and billing. [Live site](https://mspixelpulse.com/) · [Frontend](https://github.com/Oyemahak/MSPixelPulse-Frontend) · [API](https://github.com/Oyemahak/MSPixelPulse-Backend)
 - **MSPixelPulse Academy** — A learning portal with course materials, quizzes, a learner experience, and a staff studio for preparing and reviewing lesson content. [Frontend source](https://github.com/Oyemahak/MSPixelPulse-Frontend/tree/main/src/portals/academy)
 - **CanSTEM AI Tutor** — A voice-first learning prototype that retrieves information from course materials before answering. [Web app source](https://github.com/Oyemahak/canstem-ai-tutor-web)
